@@ -62,7 +62,7 @@
 [![网站](https://img.shields.io/badge/网站-个人主页-0078D4?style=for-the-badge)](https://your-website.example)
 [![邮箱](https://img.shields.io/badge/邮箱-chcctv2%40outlook.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chcctv2@outlook.com)
 
-[![QQ](https://img.shields.io/badge/QQ-3757059042-12B7F5?style=for-the-badge&logo=qq&logoColor=white)](https://img.shields.io/badge/QQ-3757059042-12B7F5?style=for-the-badge)
+![QQ](https://img.shields.io/badge/QQ-3757059042-12B7F5?style=for-the-badge&logo=qq&logoColor=white)
 ![微信](https://img.shields.io/badge/微信-18575396741-07C160?style=for-the-badge&logo=wechat&logoColor=white)
 
 ---
